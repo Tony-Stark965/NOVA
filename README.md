@@ -4,7 +4,7 @@
 
 ### *A Modern Java Desktop Dashboard*
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=22&duration=3500&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Java+Desktop+Application;Modern+GUI+Dashboard;Calculator+%7C+Quiz+%7C+Search+%7C+History+%7C+Clock;Built+with+Java+Swing+%26+JavaFX" />
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=22&duration=3500&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Java+Desktop+Application;Modern+GUI+Dashboard;Calculator+%7C+Quiz+%7C+Search+%7C+History+%7C+Clock;Built+with+Java+Swing" />
 
 ---
 
@@ -19,7 +19,7 @@
 
 # 🚀 Overview
 
-NOVA is a sleek desktop application developed using **Java Swing / JavaFX** that combines productivity tools, educational utilities, and interactive widgets into one modern interface.
+NOVA is a modern Java desktop application built using **Java Swing**. It combines educational tools and productivity utilities into a clean and interactive dashboard.
 
 ---
 
@@ -30,7 +30,8 @@ NOVA is a sleek desktop application developed using **Java Swing / JavaFX** that
 - 🕒 Date & Time Panel
 - 🧠 Quiz Arena
 - 📜 Activity History
-- 🏗️ Modular GUI Architecture
+- 🎨 Modern GUI
+- 🏗️ Modular Architecture
 
 ---
 
@@ -41,21 +42,43 @@ src/
 │
 ├── Main.java
 ├── NovaGUI.java
-├── CalculatorGUI.java
-├── QuizGUI.java
 ├── SearchGUI.java
-├── HistoryGUI.java
-└── TimeGUI.java
+├── CalculatorGUI.java
+├── TimeGUI.java
+├── QuizGUI.java
+└── HistoryGUI.java
+
+images/
+├── atom.png
+├── derivative.png
+├── force.png
+├── inheritance.png
+├── integration.png
+├── matrix.png
+├── ohms law.png
+├── polymorphism.png
+├── transformer.png
+└── velocity.png
+
+screenshots/
+├── Screenshot 2026-08-03 230612(1).png
+├── Screenshot 2026-08-03 230625(1).png
+├── Screenshot 2026-08-03 230710(1).png
+├── Screenshot 2026-08-03 230720(1).png
+├── Screenshot 2026-08-03 230728(1).png
+├── Screenshot 2026-08-03 230736(1).png
+├── Screenshot 2026-08-03 230742(1).png
+└── Screenshot 2026-08-03 230756(1).png
 ```
 
 ---
 
-# 📸 Application Preview
+# 📸 Application Screenshots
 
 ## 🏠 Dashboard
 
 <p align="center">
-<img src="screenshots/Screenshot%202026-08-03%20230546.png" width="900">
+<img src="screenshots/Screenshot%202026-08-03%20230612(1).png" width="900">
 </p>
 
 ---
@@ -63,7 +86,7 @@ src/
 ## 🔍 Smart Search
 
 <p align="center">
-<img src="screenshots/Screenshot%202026-08-03%20230555.png" width="900">
+<img src="screenshots/Screenshot%202026-08-03%20230625(1).png" width="900">
 </p>
 
 ---
@@ -71,7 +94,7 @@ src/
 ## 🧮 Calculator Pro
 
 <p align="center">
-<img src="screenshots/Screenshot%202026-08-03%20230612.png" width="900">
+<img src="screenshots/Screenshot%202026-08-03%20230710(1).png" width="900">
 </p>
 
 ---
@@ -79,7 +102,7 @@ src/
 ## 🕒 Date & Time Panel
 
 <p align="center">
-<img src="screenshots/Screenshot%202026-08-03%20230625.png" width="900">
+<img src="screenshots/Screenshot%202026-08-03%20230720(1).png" width="900">
 </p>
 
 ---
@@ -88,11 +111,11 @@ src/
 
 | Quiz Menu | Quiz Question |
 |:---------:|:-------------:|
-| ![](screenshots/Screenshot%202026-08-03%20230710.png) | ![](screenshots/Screenshot%202026-08-03%20230720.png) |
+| ![](screenshots/Screenshot%202026-08-03%20230728(1).png) | ![](screenshots/Screenshot%202026-08-03%20230736(1).png) |
 
 | Quiz Result | Activity History |
 |:-----------:|:----------------:|
-| ![](screenshots/Screenshot%202026-08-03%20230728.png) | ![](screenshots/Screenshot%202026-08-03%20230736.png) |
+| ![](screenshots/Screenshot%202026-08-03%20230742(1).png) | ![](screenshots/Screenshot%202026-08-03%20230756(1).png) |
 
 ---
 
@@ -100,7 +123,6 @@ src/
 
 - Java
 - Swing
-- JavaFX
 - Git
 - GitHub
 - VS Code
@@ -114,7 +136,7 @@ git clone https://github.com/Tony-Stark965/NOVA.git
 cd NOVA
 ```
 
-Open the project in **VS Code**, **IntelliJ IDEA**, or **Eclipse**, then run:
+Open the project in **VS Code**, **IntelliJ IDEA**, or **Eclipse** and run:
 
 ```text
 Main.java
@@ -123,18 +145,18 @@ Main.java
 ### Requirements
 
 - Java JDK 17+
-- Java Swing / JavaFX
+- Java Swing
 
 ---
 
 # 📌 Future Improvements
 
 - 🌙 Dark Theme
-- 🤖 AI Chat Assistant
+- 🤖 AI Assistant
 - 📝 Notes Module
-- 📅 Calendar Integration
+- 📅 Calendar
 - 🔔 Notifications
-- 🌐 Online Search Support
+- 🌐 Internet Search
 - 🎨 Better Animations
 
 ---
