@@ -10,7 +10,7 @@
 
 ![Java](https://img.shields.io/badge/Java-17-orange?style=for-the-badge&logo=openjdk)
 ![Platform](https://img.shields.io/badge/Platform-Windows-blue?style=for-the-badge)
-![License](https://img.shields.io/badge/Status-Development-success?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Development-success?style=for-the-badge)
 ![GitHub](https://img.shields.io/badge/Git-GitHub-black?style=for-the-badge&logo=github)
 
 </div>
@@ -25,23 +25,18 @@ NOVA is a sleek desktop application developed using **Java Swing / JavaFX** that
 
 # ✨ Features
 
-✅ Calculator
-
-✅ Interactive Quiz
-
-✅ Smart Search
-
-✅ Activity History
-
-✅ Clock & Timer
-
-✅ Modular GUI Architecture
+- 🔍 Smart Search
+- 🧮 Calculator Pro
+- 🕒 Date & Time Panel
+- 🧠 Quiz Arena
+- 📜 Activity History
+- 🏗️ Modular GUI Architecture
 
 ---
 
 # 🏗️ Project Structure
 
-```
+```text
 src/
 │
 ├── Main.java
@@ -55,15 +50,49 @@ src/
 
 ---
 
-# 🖼 STEM Gallery
+# 📸 Application Preview
 
-| Physics | Mathematics | Computer Science |
-|:--:|:--:|:--:|
-| ![](images/atom.png) | ![](images/derivative.png) | ![](images/inheritance.png) |
-| ![](images/force.png) | ![](images/integration.png) | ![](images/matrix.png) |
-| ![](images/ohms%20law.png) | — | ![](images/polymorphism.png) |
-| ![](images/transformer.png) | — | — |
-| ![](images/velocity.png) | — | — |
+## 🏠 Dashboard
+
+<p align="center">
+<img src="screenshots/Screenshot%202026-08-03%20230546.png" width="900">
+</p>
+
+---
+
+## 🔍 Smart Search
+
+<p align="center">
+<img src="screenshots/Screenshot%202026-08-03%20230555.png" width="900">
+</p>
+
+---
+
+## 🧮 Calculator Pro
+
+<p align="center">
+<img src="screenshots/Screenshot%202026-08-03%20230612.png" width="900">
+</p>
+
+---
+
+## 🕒 Date & Time Panel
+
+<p align="center">
+<img src="screenshots/Screenshot%202026-08-03%20230625.png" width="900">
+</p>
+
+---
+
+## 🧠 Quiz Arena
+
+| Quiz Menu | Quiz Question |
+|:---------:|:-------------:|
+| ![](screenshots/Screenshot%202026-08-03%20230710.png) | ![](screenshots/Screenshot%202026-08-03%20230720.png) |
+
+| Quiz Result | Activity History |
+|:-----------:|:----------------:|
+| ![](screenshots/Screenshot%202026-08-03%20230728.png) | ![](screenshots/Screenshot%202026-08-03%20230736.png) |
 
 ---
 
@@ -74,23 +103,45 @@ src/
 - JavaFX
 - Git
 - GitHub
+- VS Code
+
+---
+
+# 🚀 How to Run
+
+```bash
+git clone https://github.com/Tony-Stark965/NOVA.git
+cd NOVA
+```
+
+Open the project in **VS Code**, **IntelliJ IDEA**, or **Eclipse**, then run:
+
+```text
+Main.java
+```
+
+### Requirements
+
+- Java JDK 17+
+- Java Swing / JavaFX
 
 ---
 
 # 📌 Future Improvements
 
-- Dark Theme
-- Notes Module
-- Unit Converter
-- Scientific Calculator
-- AI Assistant
-- Better UI Animations
+- 🌙 Dark Theme
+- 🤖 AI Chat Assistant
+- 📝 Notes Module
+- 📅 Calendar Integration
+- 🔔 Notifications
+- 🌐 Online Search Support
+- 🎨 Better Animations
 
 ---
 
 <div align="center">
 
-### ⭐ If you like this project, consider giving it a star!
+## ⭐ Star this repository if you like the project!
 
 Made with ❤️ using Java
 
